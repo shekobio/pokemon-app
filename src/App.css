@@ -1,0 +1,57 @@
+img, select, button {
+    display: block;
+    margin: auto;
+}
+
+img {
+    width: 200px;
+    height: auto;
+}
+
+h1, p {
+    text-align: center;
+}
+
+button {
+    background-color: darkblue;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: royalblue;
+}
+
+select {
+    width: 200px;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid darkblue;
+    background-color: white;
+    cursor: pointer;
+}
+
+.pokemon-card {
+    background-color: white;
+    max-width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.pokemon-name {
+    text-transform: capitalize;
+    font-weight: bold;
+}
+
+.error-message {
+    color: darkred;
+    font-weight: bold;
+    font-size: 16px;
+}
